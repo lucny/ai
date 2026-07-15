@@ -1,0 +1,107 @@
+site_name: Praktické využití umělé inteligence
+site_description: Výukový kurz od pokročilého promptování po agentní systémy
+
+theme:
+  name: material
+  language: cs
+
+markdown_extensions:
+  - admonition
+  - attr_list
+  - md_in_html
+  - pymdownx.details
+  - pymdownx.superfences
+  - pymdownx.highlight
+  - pymdownx.tabbed:
+      alternate_style: true
+
+nav:
+  - Úvod: index.md
+  - "1. Jak umělá inteligence pracuje":
+      - Přehled kapitoly: kapitoly/01-jak-umela-inteligence-pracuje/index.md
+      - "AI není kouzelná encyklopedie": kapitoly/01-jak-umela-inteligence-pracuje/01-ai-neni-kouzelna-encyklopedie.md
+      - "Proč AI zní jistě, i když nemá pravdu": kapitoly/01-jak-umela-inteligence-pracuje/02-proc-ai-zni-jiste-i-kdyz-nema-pravdu.md
+      - "Co si AI pamatuje a co už zapomněla": kapitoly/01-jak-umela-inteligence-pracuje/03-co-si-ai-pamatuje-a-co-uz-zapomnela.md
+  - "2. Prompt jako nástroj řízení AI":
+      - Přehled kapitoly: kapitoly/02-prompt-jako-nastroj-rizeni-ai/index.md
+      - "Od otázky k přesnému zadání": kapitoly/02-prompt-jako-nastroj-rizeni-ai/01-od-otazky-k-presnemu-zadani.md
+      - "Sedm součástí kvalitního promptu": kapitoly/02-prompt-jako-nastroj-rizeni-ai/02-sedm-soucasti-kvalitniho-promptu.md
+      - "Prompt není zaklínadlo, ale specifikace": kapitoly/02-prompt-jako-nastroj-rizeni-ai/03-prompt-neni-zaklinadlo-ale-specifikace.md
+      - "Uč AI pomocí příkladů": kapitoly/02-prompt-jako-nastroj-rizeni-ai/04-uc-ai-pomoci-prikladu.md
+      - "Rozděl a vyřeš": kapitoly/02-prompt-jako-nastroj-rizeni-ai/05-rozdel-a-vyres.md
+      - "Kritik, editor a opravář v jednom": kapitoly/02-prompt-jako-nastroj-rizeni-ai/06-kritik-editor-a-opravar-v-jednom.md
+      - "Jeden úkol, pět různých rolí": kapitoly/02-prompt-jako-nastroj-rizeni-ai/07-jeden-ukol-pet-ruznych-roli.md
+  - "3. Strukturované odpovědi a práce s daty":
+      - Přehled kapitoly: kapitoly/03-strukturovane-odpovedi-a-prace-s-daty/index.md
+      - "Když odpověď AI musí přečíst program": kapitoly/03-strukturovane-odpovedi-a-prace-s-daty/01-kdyz-odpoved-ai-musi-precist-program.md
+      - "JSON jako společný jazyk aplikací": kapitoly/03-strukturovane-odpovedi-a-prace-s-daty/02-json-jako-spolecny-jazyk-aplikaci.md
+      - "Co dělat, když AI poruší formát": kapitoly/03-strukturovane-odpovedi-a-prace-s-daty/03-co-delat-kdyz-ai-porusi-format.md
+      - "AI čte tabulku": kapitoly/03-strukturovane-odpovedi-a-prace-s-daty/04-ai-cte-tabulku.md
+  - "4. Kritické myšlení, bezpečnost a zdroje":
+      - Přehled kapitoly: kapitoly/04-kriticke-mysleni-bezpecnost-a-zdroje/index.md
+      - "Detektivem vlastních odpovědí": kapitoly/04-kriticke-mysleni-bezpecnost-a-zdroje/01-detektivem-vlastnich-odpovedi.md
+      - "Citace, které nikdy neexistovaly": kapitoly/04-kriticke-mysleni-bezpecnost-a-zdroje/02-citace-ktere-nikdy-neexistovaly.md
+      - "Kterému zdroji věřit": kapitoly/04-kriticke-mysleni-bezpecnost-a-zdroje/03-kteremu-zdroji-verit.md
+      - "Co do AI raději nevkládat": kapitoly/04-kriticke-mysleni-bezpecnost-a-zdroje/04-co-do-ai-radeji-nevkladat.md
+      - "Prompt injection: když se dokument pokusí ovládnout agenta": kapitoly/04-kriticke-mysleni-bezpecnost-a-zdroje/05-prompt-injection-kdyz-se-dokument-pokusi-ovladnout-agenta.md
+      - "Kdo je autorem textu vytvořeného AI": kapitoly/04-kriticke-mysleni-bezpecnost-a-zdroje/06-kdo-je-autorem-textu-vytvoreneho-ai.md
+  - "5. Multimodální umělá inteligence":
+      - Přehled kapitoly: kapitoly/05-multimodalni-umela-inteligence/index.md
+      - "AI, která vidí": kapitoly/05-multimodalni-umela-inteligence/01-ai-ktera-vidi.md
+      - "Jak napsat prompt pro obraz": kapitoly/05-multimodalni-umela-inteligence/02-jak-napsat-prompt-pro-obraz.md
+      - "Proč obrázek vypadá dobře, ale vysvětluje špatně": kapitoly/05-multimodalni-umela-inteligence/03-proc-obrazek-vypada-dobre-ale-vysvetluje-spatne.md
+      - "Od fotografie k videu": kapitoly/05-multimodalni-umela-inteligence/04-od-fotografie-k-videu.md
+  - "6. AI při práci s textem a programováním":
+      - Přehled kapitoly: kapitoly/06-ai-pri-praci-s-textem-a-programovanim/index.md
+      - "AI jako redaktor, nikoli automatický spisovatel": kapitoly/06-ai-pri-praci-s-textem-a-programovanim/01-ai-jako-redaktor-nikoli-automaticky-spisovatel.md
+      - "AI jako programátorský parťák": kapitoly/06-ai-pri-praci-s-textem-a-programovanim/02-ai-jako-programatorsky-partak.md
+      - "Vypadá to jako chyba, ale kde přesně je problém": kapitoly/06-ai-pri-praci-s-textem-a-programovanim/03-vypada-to-jako-chyba-ale-kde-presne-je-problem.md
+  - "7. Dokumenty, znalostní báze a RAG":
+      - Přehled kapitoly: kapitoly/07-dokumenty-znalostni-baze-a-rag/index.md
+      - "Jak dát AI vlastní učebnici": kapitoly/07-dokumenty-znalostni-baze-a-rag/01-jak-dat-ai-vlastni-ucebnici.md
+      - "Jak AI hledá význam, i když nezná přesná slova": kapitoly/07-dokumenty-znalostni-baze-a-rag/02-jak-ai-hleda-vyznam-i-kdyz-nezna-presna-slova.md
+      - "Proč dokument musíme rozřezat na části": kapitoly/07-dokumenty-znalostni-baze-a-rag/03-proc-dokument-musime-rozrezat-na-casti.md
+      - "Odpovídej jen podle dokumentu": kapitoly/07-dokumenty-znalostni-baze-a-rag/04-odpovidej-jen-podle-dokumentu.md
+  - "8. Nástroje, API a automatizace":
+      - Přehled kapitoly: kapitoly/08-nastroje-api-a-automatizace/index.md
+      - "Jak dát AI kalkulačku, databázi a přístup k webu": kapitoly/08-nastroje-api-a-automatizace/01-jak-dat-ai-kalkulacku-databazi-a-pristup-k-webu.md
+      - "Co je API a proč ho agent potřebuje": kapitoly/08-nastroje-api-a-automatizace/02-co-je-api-a-proc-ho-agent-potrebuje.md
+      - "Kdy má AI jen odpovědět a kdy má něco udělat": kapitoly/08-nastroje-api-a-automatizace/03-kdy-ma-ai-jen-odpovedet-a-kdy-ma-neco-udelat.md
+      - "Automatizace není agent": kapitoly/08-nastroje-api-a-automatizace/04-automatizace-neni-agent.md
+      - "První AI workflow krok za krokem": kapitoly/08-nastroje-api-a-automatizace/05-prvni-ai-workflow-krok-za-krokem.md
+  - "9. AI agenti":
+      - Přehled kapitoly: kapitoly/09-ai-agenti/index.md
+      - "Kdy se z chatbota stává agent": kapitoly/09-ai-agenti/01-kdy-se-z-chatbota-stava-agent.md
+      - "Sedm orgánů AI agenta": kapitoly/09-ai-agenti/02-sedm-organu-ai-agenta.md
+      - "Jak agent plánuje další krok": kapitoly/09-ai-agenti/03-jak-agent-planuje-dalsi-krok.md
+      - "Paměť agenta není lidská paměť": kapitoly/09-ai-agenti/04-pamet-agenta-neni-lidska-pamet.md
+      - "Agent se může zacyklit": kapitoly/09-ai-agenti/05-agent-se-muze-zacyklit.md
+      - "Člověk jako součást systému": kapitoly/09-ai-agenti/06-clovek-jako-soucast-systemu.md
+  - "10. Víceagentní systémy":
+      - Přehled kapitoly: kapitoly/10-viceagentni-systemy/index.md
+      - "Proč jeden agent někdy nestačí": kapitoly/10-viceagentni-systemy/01-proc-jeden-agent-nekdy-nestaci.md
+      - "Více agentů neznamená automaticky lepší řešení": kapitoly/10-viceagentni-systemy/02-vice-agentu-neznamena-automaticky-lepsi-reseni.md
+      - "Digitální tým: vedoucí, specialista a kontrolor": kapitoly/10-viceagentni-systemy/03-digitalni-tym-vedouci-specialista-a-kontrolor.md
+      - "Jak si agenti předávají práci": kapitoly/10-viceagentni-systemy/04-jak-si-agenti-predavaji-praci.md
+      - "Autor proti kritikovi": kapitoly/10-viceagentni-systemy/05-autor-proti-kritikovi.md
+      - "Kdo řídí digitální tým": kapitoly/10-viceagentni-systemy/06-kdo-ridi-digitalni-tym.md
+  - "11. Testování a hodnocení AI systémů":
+      - Přehled kapitoly: kapitoly/11-testovani-a-hodnoceni-ai-systemu/index.md
+      - "Nestačí, že to jednou fungovalo": kapitoly/11-testovani-a-hodnoceni-ai-systemu/01-nestaci-ze-to-jednou-fungovalo.md
+      - "Jak měřit kvalitu odpovědi": kapitoly/11-testovani-a-hodnoceni-ai-systemu/02-jak-merit-kvalitu-odpovedi.md
+      - "Kdo může za chybu?": kapitoly/11-testovani-a-hodnoceni-ai-systemu/03-kdo-muze-za-chybu.md
+      - "Černá skříňka potřebuje záznam": kapitoly/11-testovani-a-hodnoceni-ai-systemu/04-cerna-skrinka-potrebuje-zaznam.md
+  - "12. Pokročilá práce s AI":
+      - Přehled kapitoly: kapitoly/12-pokrocila-prace-s-ai/index.md
+      - "Jak naladit náladu umělé inteligence": kapitoly/12-pokrocila-prace-s-ai/01-jak-naladit-naladu-umele-inteligence.md
+      - "Jak ořezat slova s chirurgickou přesností": kapitoly/12-pokrocila-prace-s-ai/02-jak-orezat-slova-s-chirurgickou-presnosti.md
+      - "Jak AI zakázat papouškování": kapitoly/12-pokrocila-prace-s-ai/03-jak-ai-zakazat-papouskovani.md
+      - "Jak zkrotit rozpočet za AI": kapitoly/12-pokrocila-prace-s-ai/04-jak-zkrotit-rozpocet-za-ai.md
+      - "Jak osedlat digitálního koně": kapitoly/12-pokrocila-prace-s-ai/05-jak-osedlat-digitalniho-kone.md
+      - "Jak napsat ústavu pro robota v Pythonu": kapitoly/12-pokrocila-prace-s-ai/06-jak-napsat-ustavu-pro-robota-v-pythonu.md
+      - "Konec zmateného parsování textu": kapitoly/12-pokrocila-prace-s-ai/07-konec-zmateneho-parsovani-textu.md
+      - "Vlastní mozek nad PDF soubory": kapitoly/12-pokrocila-prace-s-ai/08-vlastni-mozek-nad-pdf-soubory.md
+      - "Jak naučit kód chápat smysl vět": kapitoly/12-pokrocila-prace-s-ai/09-jak-naucit-kod-chapat-smysl-vet.md
+      - "Jak dát robotovi klíče od světa": kapitoly/12-pokrocila-prace-s-ai/10-jak-dat-robotovi-klice-od-sveta.md
+      - "Jak naprogramovat myšlenkový cyklus robota": kapitoly/12-pokrocila-prace-s-ai/11-jak-naprogramovat-myslenkovy-cyklus-robota.md
+      - "Když stůl začne přetékat": kapitoly/12-pokrocila-prace-s-ai/12-kdyz-stul-zacne-pretekat.md
